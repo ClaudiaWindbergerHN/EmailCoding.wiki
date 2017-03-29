@@ -1,4 +1,4 @@
-# Addressees for sign off
+## Addressees for sign off
 New In WW – Sophie and design 
 
 New In MW – Nacho and design 
@@ -21,7 +21,7 @@ Newsletter WW – Shona and design
 
 Newsletter MW – Josephine and design 
 
-# Sign off email
+## Sign off email
 Hi all,
  
 Please see the ... email attached for sign off. Can we please have sign off by ... to allow time to schedule?
@@ -30,7 +30,7 @@ Let me know if you have any comments or amends but please note, we will only be 
  
 Many thanks,
 
-# Deadlines
+## Deadlines
 NEW IN BANNER: EOD THUSDAY 
 
 BEAUTY CAMPAIGN: 12PM MONDAY 
