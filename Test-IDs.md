@@ -1,4 +1,4 @@
-# Restaurant:
+## Restaurant:
 KB = 3159
 OXO = 1851
 MANCHESTER = 2880
@@ -8,6 +8,6 @@ BRISTOL = 1574
 BIRMINGHAM = 2069
 DUBLIN = 1089
 
-# Women
+## Women
 
-# Men
+## Men
