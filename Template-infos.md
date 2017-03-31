@@ -1,1 +1,4 @@
 ## Slugs
+
+##Dimensions
+button, images
