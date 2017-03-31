@@ -1,7 +1,7 @@
 ## Slugs
 
-##Dimensions
+## Dimensions
 button, images
 
-##Email on Acid
+## Email on Acid
 Login details
